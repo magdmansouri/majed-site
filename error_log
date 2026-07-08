@@ -1,0 +1,190 @@
+[08-Jul-2026 00:46:37 Asia/Tehran] PHP Warning:  require_once(/home/lowfuz/public_html/views/config/config.php): Failed to open stream: No such file or directory in /home/lowfuz/public_html/views/layout.php on line 4
+[08-Jul-2026 00:46:37 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/lowfuz/public_html/views/config/config.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lowfuz/public_html/views/layout.php:4
+Stack trace:
+#0 /home/lowfuz/public_html/includes/functions.php(12): include()
+#1 /home/lowfuz/public_html/controllers/HomeController.php(43): render()
+#2 /home/lowfuz/public_html/index.php(72): HomeController->index()
+#3 {main}
+  thrown in /home/lowfuz/public_html/views/layout.php on line 4
+[08-Jul-2026 00:46:40 Asia/Tehran] PHP Warning:  require_once(/home/lowfuz/public_html/views/config/config.php): Failed to open stream: No such file or directory in /home/lowfuz/public_html/views/layout.php on line 4
+[08-Jul-2026 00:46:40 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/lowfuz/public_html/views/config/config.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lowfuz/public_html/views/layout.php:4
+Stack trace:
+#0 /home/lowfuz/public_html/includes/functions.php(12): include()
+#1 /home/lowfuz/public_html/controllers/HomeController.php(43): render()
+#2 /home/lowfuz/public_html/index.php(72): HomeController->index()
+#3 {main}
+  thrown in /home/lowfuz/public_html/views/layout.php on line 4
+[08-Jul-2026 00:47:35 Asia/Tehran] PHP Warning:  require_once(/home/lowfuz/public_html/views/config/config.php): Failed to open stream: No such file or directory in /home/lowfuz/public_html/views/layout.php on line 4
+[08-Jul-2026 00:47:35 Asia/Tehran] PHP Fatal error:  Uncaught Error: Failed opening required '/home/lowfuz/public_html/views/config/config.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lowfuz/public_html/views/layout.php:4
+Stack trace:
+#0 /home/lowfuz/public_html/includes/functions.php(12): include()
+#1 /home/lowfuz/public_html/controllers/HomeController.php(43): render()
+#2 /home/lowfuz/public_html/index.php(72): HomeController->index()
+#3 {main}
+  thrown in /home/lowfuz/public_html/views/layout.php on line 4
+[08-Jul-2026 01:02:01 Asia/Tehran] PHP Fatal error:  Uncaught Error: Class "BookingController" not found in /home/lowfuz/public_html/index.php:77
+Stack trace:
+#0 {main}
+  thrown in /home/lowfuz/public_html/index.php on line 77
+[08-Jul-2026 01:02:22 Asia/Tehran] PHP Fatal error:  Uncaught Error: Class "BookingController" not found in /home/lowfuz/public_html/index.php:77
+Stack trace:
+#0 {main}
+  thrown in /home/lowfuz/public_html/index.php on line 77
+[08-Jul-2026 01:02:31 Asia/Tehran] PHP Fatal error:  Uncaught Error: Class "BookingController" not found in /home/lowfuz/public_html/index.php:77
+Stack trace:
+#0 {main}
+  thrown in /home/lowfuz/public_html/index.php on line 77
+[08-Jul-2026 13:41:26 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:41:28 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:41:35 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:41:42 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:43:05 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:43:06 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:43:06 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:43:06 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:43:07 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:43:07 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:43:07 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:47:52 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:47:54 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:47:54 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:47:54 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:47:55 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:47:56 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:47:59 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:02 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:02 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:02 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:03 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:03 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:03 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:03 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:03 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:04 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:04 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:04 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:04 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:05 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:06 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:06 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:06 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:06 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:48:06 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:49:10 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:49:11 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:49:11 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:49:13 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:49:15 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:49:15 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:49:15 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:49:15 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:49:16 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:49:16 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:49:16 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:49:16 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:49:16 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:49:17 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:49:17 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:49:17 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:51:35 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:51:36 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:51:36 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:51:36 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:51:36 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:51:38 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:33 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:34 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:34 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:35 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:35 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:35 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:35 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:35 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:35 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:36 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:36 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:36 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:36 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:36 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:36 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:37 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:55:59 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:56:01 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 13:58:19 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:10:29 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:10:30 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:10:35 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:10:36 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:10:36 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:10:36 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:10:37 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:10:37 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:10:37 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:10:37 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:11:17 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:11:41 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:11:42 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:11:42 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:11:42 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:11:44 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:11:50 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:11:52 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:11:52 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:11:53 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:11:53 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:11:53 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:11:53 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 14:52:43 Asia/Tehran] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::rowCount() in /home/lowfuz/public_html/config/database.php:88
+Stack trace:
+#0 /home/lowfuz/public_html/models/SiteContent.php(57): Database->update()
+#1 /home/lowfuz/public_html/views/admin/content.php(22): SiteContent->set()
+#2 /home/lowfuz/public_html/includes/functions.php(9): include('/home/lowfuz/pu...')
+#3 /home/lowfuz/public_html/controllers/AdminController.php(38): render()
+#4 /home/lowfuz/public_html/controllers/AdminController.php(262): AdminController->renderPage()
+#5 /home/lowfuz/public_html/index.php(131): AdminController->content()
+#6 {main}
+  thrown in /home/lowfuz/public_html/config/database.php on line 88
+[08-Jul-2026 14:52:52 Asia/Tehran] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::rowCount() in /home/lowfuz/public_html/config/database.php:88
+Stack trace:
+#0 /home/lowfuz/public_html/models/SiteContent.php(57): Database->update()
+#1 /home/lowfuz/public_html/views/admin/content.php(22): SiteContent->set()
+#2 /home/lowfuz/public_html/includes/functions.php(9): include('/home/lowfuz/pu...')
+#3 /home/lowfuz/public_html/controllers/AdminController.php(38): render()
+#4 /home/lowfuz/public_html/controllers/AdminController.php(262): AdminController->renderPage()
+#5 /home/lowfuz/public_html/index.php(131): AdminController->content()
+#6 {main}
+  thrown in /home/lowfuz/public_html/config/database.php on line 88
+[08-Jul-2026 15:03:49 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 15:03:54 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 15:04:01 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 15:04:01 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 15:04:12 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 15:05:06 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 15:05:07 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 15:05:07 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 15:05:10 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 15:09:28 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 16:06:04 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 16:13:03 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 16:24:41 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 16:25:09 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 16:32:16 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 16:32:20 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 16:33:44 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 16:33:44 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 16:33:44 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 16:33:45 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 16:33:45 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 16:33:50 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 16:33:53 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 16:35:59 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 16:36:38 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 16:40:54 Asia/Tehran] Routing error: View not found: admin/login
+[08-Jul-2026 19:01:06 Asia/Tehran] PHP Fatal error:  Uncaught Error: Call to undefined function asset() in /home/lowfuz/public_html/test_datepicker.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/lowfuz/public_html/test_datepicker.php on line 8
+[08-Jul-2026 19:01:37 Asia/Tehran] PHP Fatal error:  Uncaught Error: Call to undefined function asset() in /home/lowfuz/public_html/test_datepicker.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/lowfuz/public_html/test_datepicker.php on line 8
